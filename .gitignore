@@ -1,0 +1,77 @@
+﻿# --- 操作系统生成的文件 ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- 编辑器 / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.orig
+*.rej
+
+# --- 依赖目录 ---
+node_modules/
+vendor/
+bower_components/
+packages/
+
+# --- 构建产物 / 缓存 ---
+dist/
+build/
+out/
+target/
+bin/
+obj/
+*.class
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+*.pdb
+
+# --- 日志 / 临时文件 ---
+*.log
+*.tmp
+*.temp
+*.cache
+
+# --- 环境与密钥文件 ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# --- 测试与覆盖率 ---
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- 压缩包 / 下载文件 ---
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# --- 本项目自身（如无特殊需要可自行调整） ---
